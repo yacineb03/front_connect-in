@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", "sans-serif";
+}
+
+/* Custom premium styles */
+::selection {
+  background-color: rgba(168, 85, 247, 0.3);
+  color: white;
+}
+
+body {
+  margin: 0;
+  background-color: #0a0a0a;
+}
